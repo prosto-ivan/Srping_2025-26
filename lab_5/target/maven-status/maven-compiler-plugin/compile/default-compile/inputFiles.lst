@@ -1,0 +1,11 @@
+C:\Users\vanya\Desktop\study_2026_1\Spring_framework\lab_5\src\main\java\com\example\demo\controller\CustomerController.java
+C:\Users\vanya\Desktop\study_2026_1\Spring_framework\lab_5\src\main\java\com\example\demo\Lab5Application.java
+C:\Users\vanya\Desktop\study_2026_1\Spring_framework\lab_5\src\main\java\com\example\demo\model\Customer.java
+C:\Users\vanya\Desktop\study_2026_1\Spring_framework\lab_5\src\main\java\com\example\demo\model\Order.java
+C:\Users\vanya\Desktop\study_2026_1\Spring_framework\lab_5\src\main\java\com\example\demo\repository\CustomerDao.java
+C:\Users\vanya\Desktop\study_2026_1\Spring_framework\lab_5\src\main\java\com\example\demo\repository\jdbc\CustomerDaoJdbcTemplate.java
+C:\Users\vanya\Desktop\study_2026_1\Spring_framework\lab_5\src\main\java\com\example\demo\repository\jdbc\OrderDaoJdbcTemplate.java
+C:\Users\vanya\Desktop\study_2026_1\Spring_framework\lab_5\src\main\java\com\example\demo\repository\jdbcclient\CustomerDaoJdbcClient.java
+C:\Users\vanya\Desktop\study_2026_1\Spring_framework\lab_5\src\main\java\com\example\demo\repository\OrderDao.java
+C:\Users\vanya\Desktop\study_2026_1\Spring_framework\lab_5\src\main\java\com\example\demo\service\CustomerService.java
+C:\Users\vanya\Desktop\study_2026_1\Spring_framework\lab_5\src\main\java\com\example\demo\service\CustomerServiceImpl.java

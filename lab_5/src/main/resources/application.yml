@@ -1,0 +1,18 @@
+spring:
+  datasource:
+    url: jdbc:sqlserver://DESKTOP-VLAULDL:1433;databaseName=Lab05;encrypt=false;trustServerCertificate=true;
+    username: lab_user
+    password: Vanygar.962
+    driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver
+
+
+
+  jdbc:
+    template:
+      fetch-size: 100
+
+  main:
+    banner-mode: off
+
+server:
+  port: 8080
